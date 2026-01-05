@@ -1,0 +1,17 @@
+public class Main {
+    public static void main(String[] args) {
+
+try{
+      int result=10/0;
+
+    
+     boolean myBoolean=true;
+     String data="data";
+
+}  catch(ArithmeticException F)
+    {System.out.println(F);}
+
+  System.out.println("Rest of code"); 
+
+    }
+}
